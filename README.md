@@ -18,10 +18,11 @@ All meal content lives in [`meal-plan.json`](meal-plan.json). Set its top-level 
 
 GitHub Actions validates the document, runs tests, generates the homepage and every plan page, and publishes `_site`. Invalid content stops deployment. Displaying meals and recipes does not require JavaScript or a JSON request.
 
-The catalog includes 14 plans. The three-day 2,000-calorie simple plan (40/40/20 carbs/protein/fat) is now the default:
+The catalog includes 15 plans. The three-day Mi Tienda baked tostada plan is now the default (2,000 calories; 40/40/20 carbs/protein/fat).
 
 | Plan ID | Days | Calorie target | Estimated regular-day calories | Protein target |
 | --- | --- | --- | --- | --- |
+| `three-day-2000-tostadas` | 3 | 2,000 | 2,032 | 200 g |
 | `three-day-2000-simple` | 3 | 2,000 | 1,996 | 200 g |
 | `four-day-2400-creamy-beef` | 4 | 2,400 | 2,382–2,412 | 210 g |
 | `four-day-2400-variety` | 4 | 2,400 | 2,397–2,403 | 210 g |
@@ -208,3 +209,9 @@ Groceries include **all** ingredients, including items already on hand and pantr
 ## Three-day 2,000-calorie simple plan
 
 `three-day-2000-simple` is the default. The same meals repeat for three days by request, using per-slot repeat overrides. Breakfast includes 30 g dry steel-cut oats, one apple, 200 g Fage 0% and two cappuccinos, each with 6 fl oz 2% ultra-filtered milk measured before frothing. Lunch is lemon-garlic chicken breast with skin-on potatoes, green beans and yogurt sauce. Dinner is creamy 96/4 beef cavatappi with 60 g dry pasta per serving. The snack is 150 g 2% cottage cheese and one pineapple-in-juice cup, with no workout replacement. Lunch and dinner guides scale to three portions; breakfast and snack guides show one portion. Groceries include all ingredients without subtracting household inventory. Existing plans remain available.
+
+## Three-day Mi Tienda baked tostada plan
+
+`three-day-2000-tostadas` is the default. All three days repeat the approved apple-oat/yogurt/two-cappuccino breakfast, chicken tinga tostadas for lunch, garlic-lime pork rice bowls for dinner, and cottage cheese with pineapple for the snack. Each lunch uses three regular H-E-B Mi Tienda Baked Corn Tostadas. The official label per three tostadas (34 g) is 130 calories, 28 g carbs, 3 g protein and 1 g fat. One 18-count package covers the nine needed. This is the regular baked product, not the nopal or fried version: https://www.heb.com/product-detail/h-e-b-mi-tienda-baked-corn-tostadas/2275021 .
+
+Pork is weighed raw; rice is 60 g dry per serving. Lunch and dinner guides scale to three portions. Store chicken filling separately from shells and cold toppings; assemble tostadas immediately before eating. Groceries include all ingredients without subtracting household inventory. Older plans remain available.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "activePlanId": "three-day-2000-simple",
+  "activePlanId": "three-day-2000-tostadas",
   "site": {
     "brand": "THE DAILY PLATE",
     "heroHeading": "Food sorted.",
@@ -450,6 +450,41 @@
         "storageNote": "Cook all three lunch and dinner portions in one prep session. Apple oats can also be batch-cooked; keep yogurt and cottage cheese chilled. Refrigerate cooked food within two hours, keep yogurt sauce separate and use the portions over three days. Reheat cooked leftovers to 165°F / 74°C.",
         "nutritionNote": "Nutrition includes three meals, the snack and two cappuccinos daily. Baselines are Fairlife 2%, Fage 0%, 2% cottage cheese, plain vegetables and the specified 96/4 beef reference. Brands, produce sizes and yields vary. All three days intentionally repeat the same meals. Ingredient-based daily estimates: 1,996 calories, 203.9 g carbs, 203.9 g protein and 43.2 g fat; approximately 40% carbs / 40% protein / 19% fat."
       }
+    },
+    "three-day-2000-tostadas": {
+      "title": "Mi Tienda baked tostadas & pork bowls · 2,000 calories",
+      "people": 1,
+      "targets": {
+        "calories": 2000,
+        "proteinGrams": 200,
+        "macroPercent": {
+          "carbs": 40,
+          "protein": 40,
+          "fat": 20
+        }
+      },
+      "days": [
+        "three-day-2000-tostadas-day-01",
+        "three-day-2000-tostadas-day-02",
+        "three-day-2000-tostadas-day-03"
+      ],
+      "extraItems": [],
+      "repeatLimitOverrides": {
+        "breakfast": 3,
+        "lunch": 3,
+        "dinner": 3,
+        "snack": 3
+      },
+      "copy": {
+        "heroDescription": "Three simple days with chicken tinga on H-E-B Mi Tienda baked tostadas, garlic-lime pork rice bowls, apple oats and two breakfast cappuccinos.",
+        "planAside": "One prep session. Crisp tostadas. Three easy days.",
+        "recipeIntro": "Lunch and dinner guides are scaled to three portions; breakfast and snack guides show one serving. Assemble tostadas just before eating.",
+        "targetNote": "Approximate daily targets: 2,000 calories, 200 g carbs, 200 g protein and 44 g fat. Both cappuccinos are included. Macro percentages normalize 4/4/9 energy.",
+        "workoutNote": "Use the same cottage cheese and pineapple snack on rest and training days. No extra Fairlife shake or replacement workout snack is included.",
+        "shoppingNote": "Includes every ingredient for three days and one person, including pantry items; nothing is subtracted for food already on hand. Requires 9 regular Mi Tienda baked tostadas: buy one 18-count package. Includes 660 g raw chicken, 750 g raw pork, 180 g dry rice, 930 g Fage 0%, 450 g cottage cheese, 36 fl oz cappuccino milk and 3 pineapple cups.",
+        "storageNote": "Cook tinga filling, pork and rice in one prep session. Refrigerate cooked food promptly and eat over three days. Keep tostadas dry, lettuce and yogurt chilled, and avocado separate. Reheat cooked food to 165°F / 74°C, then assemble tostadas immediately before eating.",
+        "nutritionNote": "Nutrition includes all three meals, the snack and two cappuccinos daily. Uses the official regular Mi Tienda baked corn tostada label: 3 tostadas (34 g), 130 calories, 28 g carbs, 3 g protein and 1 g fat. Fage 0%, Fairlife 2%, 2% cottage cheese and plain vegetables are the other baselines. Brands and produce sizes vary. Ingredient-based daily totals: 2,032 calories, 214.3 g carbs, 201.4 g protein and 42.1 g fat; approximately 42% carbs / 39% protein / 19% fat."
+      }
     }
   },
   "groceryGroups": [
@@ -777,6 +812,30 @@
         "breakfast": "simple-2000-breakfast",
         "lunch": "simple-2000-chicken",
         "dinner": "simple-2000-beef-pasta",
+        "snack": "simple-2000-snack"
+      }
+    },
+    "three-day-2000-tostadas-day-01": {
+      "meals": {
+        "breakfast": "simple-2000-breakfast",
+        "lunch": "tinga-tostadas",
+        "dinner": "tinga-pork-rice",
+        "snack": "simple-2000-snack"
+      }
+    },
+    "three-day-2000-tostadas-day-02": {
+      "meals": {
+        "breakfast": "simple-2000-breakfast",
+        "lunch": "tinga-tostadas",
+        "dinner": "tinga-pork-rice",
+        "snack": "simple-2000-snack"
+      }
+    },
+    "three-day-2000-tostadas-day-03": {
+      "meals": {
+        "breakfast": "simple-2000-breakfast",
+        "lunch": "tinga-tostadas",
+        "dinner": "tinga-pork-rice",
         "snack": "simple-2000-snack"
       }
     }
@@ -8182,6 +8241,198 @@
         "url": "https://github.com/badstreff/static-meal-plan"
       },
       "family": "simple-2000-snack"
+    },
+    "tinga-tostadas": {
+      "title": "Chicken tinga baked tostadas",
+      "shortTitle": "Chicken tinga baked tostadas",
+      "kind": "lunch",
+      "preparation": "batch",
+      "servings": 1,
+      "prepTime": "About 35 min",
+      "nutrition": {
+        "calories": 634,
+        "carbsGrams": 62.3,
+        "proteinGrams": 67.8,
+        "fatGrams": 13.4
+      },
+      "description": "Three H-E-B Mi Tienda baked corn tostadas topped with saucy chicken, black beans, avocado and lime yogurt.",
+      "ingredients": [
+        {
+          "itemId": "mi-tienda-baked-tostadas",
+          "quantity": 3,
+          "unit": "count"
+        },
+        {
+          "itemId": "chicken-breast",
+          "quantity": 220,
+          "unit": "g",
+          "label": "raw chicken breast; cook and shred"
+        },
+        {
+          "itemId": "tinga-black-beans",
+          "quantity": 60,
+          "unit": "g",
+          "label": "cooked black beans, weighed after draining; mash before spreading"
+        },
+        {
+          "itemId": "tinga-avocado",
+          "quantity": 40,
+          "unit": "g",
+          "label": "edible avocado flesh"
+        },
+        {
+          "itemId": "leftovers-fage",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "itemId": "crushed-tomatoes",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "itemId": "tinga-onion",
+          "quantity": 50,
+          "unit": "g",
+          "label": "raw yellow onion, sliced"
+        },
+        {
+          "itemId": "tinga-lettuce",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "itemId": "lime-juice",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "itemId": "garlic",
+          "quantity": 1,
+          "unit": "clove"
+        },
+        {
+          "itemId": "tinga-chipotle",
+          "quantity": null,
+          "unit": "tsp",
+          "asNeeded": true,
+          "label": "Chipotle powder, to taste",
+          "format": "{label}"
+        },
+        {
+          "itemId": "spices",
+          "quantity": null,
+          "unit": "tsp",
+          "asNeeded": true,
+          "label": "Cumin, to taste",
+          "format": "{label}"
+        },
+        {
+          "itemId": "salt-pepper",
+          "quantity": null,
+          "unit": "tsp",
+          "asNeeded": true,
+          "label": "Salt and pepper, to taste",
+          "format": "{label}"
+        }
+      ],
+      "steps": [
+        "Cook chicken in a covered pan with a little water until the thickest part reaches 165°F / 74°C. Shred it; raw weight is the listed amount.",
+        "In a nonstick skillet, soften sliced onion with a splash of water. Add crushed tomatoes, garlic, chipotle, cumin and salt; simmer until saucy. Stir in cooked shredded chicken. No added oil is included.",
+        "Refrigerate the filling promptly in three equal portions. Keep tostadas dry in their package and store beans, lettuce and yogurt separately. Cut avocado just before eating, or store cut flesh tightly covered with lime.",
+        "For each meal, reheat one portion of chicken filling and beans to 165°F / 74°C. Mix the yogurt with lime juice.",
+        "Assemble exactly three tostadas per person: spread with beans and add chicken tinga, lettuce, avocado and lime yogurt. Serve any extra filling alongside. Assemble immediately before eating to keep the shells crisp."
+      ],
+      "note": "Quantities are per serving before scaling. The three-day guide shows 9 tostadas, 660 g raw chicken, 180 g drained beans, 120 g avocado, 180 g yogurt, 300 g tomatoes, 150 g onion and 150 g lettuce. One 18-count package covers all three lunches with 9 tostadas left. Weigh chicken raw, beans drained and avocado without skin or pit. Nutrition uses the regular baked tostada label.",
+      "source": {
+        "label": "Original recipe for this plan",
+        "url": "https://github.com/badstreff/static-meal-plan"
+      },
+      "family": "tinga-tostadas"
+    },
+    "tinga-pork-rice": {
+      "title": "Garlic-lime pork & rice bowls",
+      "shortTitle": "Garlic-lime pork & rice bowls",
+      "kind": "dinner",
+      "preparation": "batch",
+      "servings": 1,
+      "prepTime": "About 40 min",
+      "nutrition": {
+        "calories": 722,
+        "carbsGrams": 71.3,
+        "proteinGrams": 69.6,
+        "fatGrams": 16.7
+      },
+      "description": "Pork tenderloin with white rice, mixed vegetables and garlic-lime yogurt. Each portion includes 60 g dry rice.",
+      "ingredients": [
+        {
+          "itemId": "pork-tenderloin",
+          "quantity": 250,
+          "unit": "g",
+          "label": "raw pork tenderloin; trim silver skin"
+        },
+        {
+          "itemId": "white-rice",
+          "quantity": 60,
+          "unit": "g",
+          "label": "dry white rice; cook according to package"
+        },
+        {
+          "itemId": "mixed-vegetables",
+          "quantity": 150,
+          "unit": "g",
+          "label": "plain frozen mixed vegetables"
+        },
+        {
+          "itemId": "variety-oil",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "itemId": "leftovers-fage",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "itemId": "lime-juice",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "itemId": "garlic",
+          "quantity": 1,
+          "unit": "clove"
+        },
+        {
+          "itemId": "spices",
+          "quantity": null,
+          "unit": "tsp",
+          "asNeeded": true,
+          "label": "Cumin and paprika, to taste",
+          "format": "{label}"
+        },
+        {
+          "itemId": "salt-pepper",
+          "quantity": null,
+          "unit": "tsp",
+          "asNeeded": true,
+          "label": "Salt and pepper, to taste",
+          "format": "{label}"
+        }
+      ],
+      "steps": [
+        "Season pork with cumin, paprika, salt and pepper. Roast in a parchment-lined pan until the center reaches 145°F / 63°C, then rest at least three minutes before slicing.",
+        "Cook the measured dry rice according to the package. Microwave or steam the mixed vegetables without extra fat.",
+        "Divide the measured olive oil between rice and vegetables. Mix yogurt with lime and finely grated garlic for a cold sauce.",
+        "Divide pork, rice, vegetables and sauce evenly into the displayed portions. Refrigerate cooked food within two hours; keep sauce separate.",
+        "Reheat one cooked portion to 165°F / 74°C, then add the cold sauce."
+      ],
+      "note": "Meat is weighed raw and rice dry. The three-day guide shows 750 g pork, 180 g dry rice, 450 g vegetables, 24 g oil and 150 g yogurt. Divide all cooked components evenly. Use plain vegetables; added sauces change nutrition.",
+      "source": {
+        "label": "Original recipe for this plan",
+        "url": "https://github.com/badstreff/static-meal-plan"
+      },
+      "family": "tinga-pork-rice"
     }
   },
   "items": {
@@ -10809,6 +11060,137 @@
         "carbsGrams": 10.5,
         "fatGrams": 0.3,
         "basis": "Approximate plain green bean reference per 150 g; no butter or sauce included."
+      }
+    },
+    "mi-tienda-baked-tostadas": {
+      "label": "H-E-B Mi Tienda Baked Corn Tostadas (regular)",
+      "group": "Grains, cans & nuts",
+      "unit": "count",
+      "units": {
+        "count": 1
+      },
+      "shopping": {
+        "packSize": 18,
+        "packLabel": "18-count package",
+        "showRequired": true
+      },
+      "nutrition": {
+        "quantity": 3,
+        "unit": "count",
+        "calories": 130,
+        "proteinGrams": 3,
+        "carbsGrams": 28,
+        "fatGrams": 1,
+        "basis": "Official H-E-B label: 3 regular baked corn tostadas (34 g). This is the regular version, not the nopal or fried variety.",
+        "source": {
+          "label": "H-E-B Mi Tienda Baked Corn Tostadas nutrition",
+          "url": "https://www.heb.com/product-detail/h-e-b-mi-tienda-baked-corn-tostadas/2275021"
+        }
+      }
+    },
+    "tinga-black-beans": {
+      "label": "Cooked black beans, drained",
+      "group": "Grains, cans & nuts",
+      "unit": "g",
+      "units": {
+        "g": 1
+      },
+      "shopping": {
+        "packSize": 255,
+        "packLabel": "can (about 255 g drained)",
+        "showRequired": true,
+        "suffix": "drained weight; actual can yields vary"
+      },
+      "nutrition": {
+        "quantity": 172,
+        "unit": "g",
+        "calories": 227,
+        "proteinGrams": 15.2,
+        "carbsGrams": 40.8,
+        "fatGrams": 0.9,
+        "basis": "Approximate cooked/drained black bean reference per 172 g. Weigh after draining."
+      }
+    },
+    "tinga-onion": {
+      "label": "Yellow onion, weighed",
+      "group": "Produce & frozen",
+      "unit": "g",
+      "units": {
+        "g": 1
+      },
+      "shopping": {
+        "roundTo": 50,
+        "suffix": "raw weight; about one medium onion for the full batch"
+      },
+      "nutrition": {
+        "quantity": 100,
+        "unit": "g",
+        "calories": 40,
+        "proteinGrams": 1.1,
+        "carbsGrams": 9.3,
+        "fatGrams": 0.1,
+        "basis": "Approximate raw yellow onion reference."
+      }
+    },
+    "tinga-avocado": {
+      "label": "Avocado flesh",
+      "group": "Produce & frozen",
+      "unit": "g",
+      "units": {
+        "g": 1
+      },
+      "shopping": {
+        "roundTo": 10,
+        "suffix": "edible flesh; about one medium avocado for the batch"
+      },
+      "nutrition": {
+        "quantity": 100,
+        "unit": "g",
+        "calories": 160,
+        "proteinGrams": 2,
+        "carbsGrams": 8.5,
+        "fatGrams": 14.75,
+        "basis": "Approximate avocado flesh reference; excludes skin and pit."
+      }
+    },
+    "tinga-lettuce": {
+      "label": "Shredded lettuce",
+      "group": "Produce & frozen",
+      "unit": "g",
+      "units": {
+        "g": 1
+      },
+      "shopping": {
+        "roundTo": 50
+      },
+      "nutrition": {
+        "quantity": 50,
+        "unit": "g",
+        "calories": 7,
+        "proteinGrams": 0.5,
+        "carbsGrams": 1.5,
+        "fatGrams": 0.1,
+        "basis": "Approximate shredded lettuce reference."
+      }
+    },
+    "tinga-chipotle": {
+      "label": "Chipotle powder",
+      "group": "Pantry check",
+      "unit": "tsp",
+      "units": {
+        "tsp": 1
+      },
+      "shopping": {
+        "mode": "pantry"
+      },
+      "nutrition": {
+        "quantity": 1,
+        "unit": "tsp",
+        "calories": 6,
+        "proteinGrams": 0.3,
+        "carbsGrams": 1,
+        "fatGrams": 0.3,
+        "basis": "Optional seasoning excluded from estimates when unmeasured."
       }
     }
   },
